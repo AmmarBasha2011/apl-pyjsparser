@@ -1,0 +1,20 @@
+{
+  "name": "pyjsparser",
+  "package": "pyjsparser",
+  "version": "1.0.0",
+  "title": "مكتبة pyjsparser — مكتبة pyjsparser للغة APL للغة APL",
+  "description": "مكتبة pyjsparser للغة APL. كلمات عربية للغة APL تلف حزمة pyjsparser.",
+  "entry": "pyjsparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyjsparser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyjsparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyjsparser"
+}
