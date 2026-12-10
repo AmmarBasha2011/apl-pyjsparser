@@ -3,7 +3,7 @@
  "package": "pyjsparser",
  "version": "1.0.0",
  "title": "مكتبة pyjsparser للغة APL",
- "description": "مكتبة pyjsparser للغة APL. كلمات عربية للغة APL تلف حزمة pyjsparser.",
+ "description": "تحليل شيفرة JavaScript بأسماء عربية: العُقد والأخطاء والشجرة.",
  "entry": "pyjsparser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
